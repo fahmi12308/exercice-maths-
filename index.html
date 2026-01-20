@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercices Automatiques</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Exercices Automatiques</h1>
+    
+    <div id="niveau-selection">
+        <button onclick="genererExercice('1AC')">1AC</button>
+        <button onclick="genererExercice('2AC')">2AC</button>
+        <button onclick="genererExercice('3AC')">3AC</button>
+    </div>
+
+    <div id="exercices" style="display:none;">
+        <div class="exercice">
+            <h2>Exercice 1 (Équation)</h2>
+            <p id="eq1"></p>
+            <input type="text" id="reponse1" placeholder="Ta réponse">
+        </div>
+
+        <div class="exercice">
+            <h2>Exercice 2 (Problème)</h2>
+            <p id="prob1"></p>
+            <input type="text" id="reponse2" placeholder="Ta réponse">
+        </div>
+
+        <button id="verifierBtn">J'ai fini mon travail</button>
+
+        <div id="resultats" style="display:none;">
+            <p>Résultat Exercice 1 : <span id="res1"></span></p>
+            <p>Résultat Exercice 2 : <span id="res2"></span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
